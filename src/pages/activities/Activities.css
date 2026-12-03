@@ -19,6 +19,20 @@ background-position: center;
     margin: 0 auto;
 }
 
+.activities-feedback{
+    margin: 0;
+    padding: 15px 8%;
+    background-color: var(--lightpink);
+    color: var(--garnet);
+    text-align: center;
+    font-family: 'Lato', sans-serif;
+    font-weight: bold;
+}
+
+.activities-feedback:empty{
+    display: none;
+}
+
 
 /* Small Screens */
 @media only screen and (max-width: 768px) {

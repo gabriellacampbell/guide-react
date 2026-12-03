@@ -2,7 +2,7 @@ import {useRef} from "react"
 import "../list/List.css"
 import "./ActivityCard.css"
 
-const ActivityCard = ({activity, image}) =>{
+const ActivityCard = ({activity, image, onEdit, onDelete, busy}) =>{
     const dialog = useRef(null)
 
     const openDetails = () =>{
@@ -23,6 +23,27 @@ const ActivityCard = ({activity, image}) =>{
             >
                 <img src={image} alt={activity.name} />
             </button>
+            <div className="activity-management">
+                <button
+                    type="button"
+                    className="activity-edit"
+                    onClick={() => onEdit(activity)}
+                    disabled={busy}
+                    aria-label={"Edit " + activity.name}
+                >
+                    Edit
+                </button>
+
+                <button
+                    type="button"
+                    className="activity-delete"
+                    onClick={() => onDelete(activity)}
+                    disabled={busy}
+                    aria-label={"Delete " + activity.name}
+                >
+                    Delete
+                </button>
+            </div>
             <div className="listing-card-text">
                 <h3>
                     <button

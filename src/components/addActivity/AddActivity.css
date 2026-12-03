@@ -100,6 +100,29 @@
     overflow-wrap: anywhere;
 }
 
+.add-activity .edit-activity-current-image{
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: 180px;
+    object-fit: contain;
+    background-color: var(--lightpink);
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.edit-activity-actions{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.add-activity .edit-activity-cancel{
+    background-color: transparent;
+    color: var(--garnet);
+    border: 1px solid var(--garnet);
+}
+
 @media only screen and (max-width: 768px){
     .add-activity-grid{
         grid-template-columns: 1fr;
