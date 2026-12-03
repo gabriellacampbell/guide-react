@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/guide-react/static/css/main.7e859371.css",
-    "main.js": "/guide-react/static/js/main.3843fce3.js",
+    "main.css": "/guide-react/static/css/main.6a9e02af.css",
+    "main.js": "/guide-react/static/js/main.c5ceb006.js",
     "static/media/gooutfit1.png": "/guide-react/static/media/gooutfit1.70bb15bb38ea62217604.png",
     "static/media/generate_image_02.png": "/guide-react/static/media/generate_image_02.00498063846c924b60f0.png",
     "static/media/background_generator_01.png": "/guide-react/static/media/background_generator_01.eb0beef472da9503dcf9.png",
@@ -30,11 +30,11 @@
     "static/media/damills.jpg": "/guide-react/static/media/damills.ea59262f28f2b93dbba9.jpg",
     "static/media/apt5.jpg": "/guide-react/static/media/apt5.c4b534dd5594ef0ab77d.jpg",
     "index.html": "/guide-react/index.html",
-    "main.7e859371.css.map": "/guide-react/static/css/main.7e859371.css.map",
-    "main.3843fce3.js.map": "/guide-react/static/js/main.3843fce3.js.map"
+    "main.6a9e02af.css.map": "/guide-react/static/css/main.6a9e02af.css.map",
+    "main.c5ceb006.js.map": "/guide-react/static/js/main.c5ceb006.js.map"
   },
   "entrypoints": [
-    "static/css/main.7e859371.css",
-    "static/js/main.3843fce3.js"
+    "static/css/main.6a9e02af.css",
+    "static/js/main.c5ceb006.js"
   ]
 }
